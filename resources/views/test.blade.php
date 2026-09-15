@@ -1692,11 +1692,11 @@
                         } else {
                             throw new Error('HTTP ' + res.status + ' — ' + JSON.stringify(json));
                         }
-                    } catch (err) {
+                    } catch {
                         btn.disabled = false;
                         btn.textContent = 'Start Your Project';
                         hint.style.color = '#e53e3e';
-                        hint.textContent = 'Error: ' + err.message;
+                        hint.textContent = 'Something went wrong — please email us directly at hello@karamadata.ai';
                     }
                 });
                 </script>
