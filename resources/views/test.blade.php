@@ -975,7 +975,7 @@
                         <span style="color: #043763;">Quality We Can </span>
                         <span class="accent">Prove</span>
                     </div>
-                    <p class="lead results__lead">In our first structured pilot, two Palestinian annotators in Gaza completed 3,031 annotation tasks across three task types — every result benchmarked against published international standards.</p>
+                    <p class="lead results__lead">In our first structured pilot, our annotation team completed 3,031 annotation tasks across three task types — every result benchmarked against published international standards.</p>
                 </div>
             </div>
 
@@ -1310,67 +1310,6 @@
         </div>
     </section>
 
-    <!-- Partnership Section -->
-    <section id="partnership" class="section section--white">
-        <div class="stack container">
-            <!-- Main Title -->
-            <h2 class="partner__title">Stronger together for lasting impact</h2>
-
-            <!-- Partnership Description & Diagram Row -->
-            <div class="partner__row">
-                <!-- Left: Partnership Description -->
-                <div class="partner__desc">
-                    <p class="partner__text">We operate in partnership with Gaza Children Village (GCV), providing operational infrastructure and community ties that allow us to build and retain a stable, highly-qualified annotator workforce.</p>
-                </div>
-
-                <!-- Right: Partnership Diagram (Horizontal) -->
-                <div class="diagram">
-                    <!-- Karama Data Circle -->
-                    <div class="diagram__circle">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3-8c0 1.66-1.34 3-3 3s-3-1.34-3-3 1.34-3 3-3 3 1.34 3 3z" fill="#488EFF"/>
-                        </svg>
-                        <div class="diagram__name">Karama Data</div>
-                        <div class="diagram__desc">AI Expertise, Technology, Quality Standards</div>
-                        <div class="diagram__dot"></div>
-                    </div>
-                    <!-- X Symbol -->
-                    <div class="diagram__x">×</div>
-                    <!-- GCV Circle -->
-                    <div class="diagram__circle">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm0 7c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4zm6 5H3v-2c0-1.5 3.33-2.5 6-2.5s6 1 6 2.5v2z" fill="#488EFF"/>
-                        </svg>
-                        <div class="diagram__name">GCV</div>
-                        <div class="diagram__desc">Regional Operations, Infrastructure, Community Impact</div>
-                        <div class="diagram__dot"></div>
-                    </div>
-                    <!-- Arrow Right -->
-                    <div class="diagram__arrow">→</div>
-                    <!-- Result Box -->
-                    <div class="diagram__result">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0-6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm0 7c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4zm6 5H6v-2c0-1.5 3.33-2.5 6-2.5s6 1 6 2.5v2z" fill="#488EFF"/>
-                        </svg>
-                        <p class="diagram__result-title">Stable, Highly-Qualified Workforce</p>
-                        <p class="diagram__result-text">Better quality, stronger outcomes, lasting impact</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Payment & Regional Access Box -->
-            <div id="payment-access" class="payment">
-                <!-- Left Content -->
-                <div class="payment__content">
-                    <h3 class="payment__title">Payment & Regional Access</h3>
-                    <p class="payment__text">Our payment corridor runs through Gaza Children Village (GCV) — a nonprofit already equipped to move compliant payments into the region.</p>
-                </div>
-
-                <!-- Right: GCV Logo -->
-                <div class="payment__logo"></div>
-            </div>
-        </div>
-    </section>
 
     <!-- Team Section -->
     <section id="team-section" class="section section--white">
@@ -1439,28 +1378,10 @@
                     <p class="team-card__bio">In-region operations advisor ensuring on-the-ground operational credibility, annotator welfare and delivery quality</p>
                 </div>
 
-                <!-- David Hasan Card -->
-                <div class="team-card">
-                    <div class="team-card__top">
-                        <div class="avatar">
-                            <span>DH</span>
-                        </div>
-                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 37 37" fill="none" class="team-card__li">
-                            <g clip-path="url(#clip3)"><rect width="36.39" height="36.39" rx="5" fill="white"/><path d="M31.006 31.0065H25.6142V22.5625C25.6142 20.5489 25.5782 17.9568 22.8099 17.9568C20.0016 17.9568 19.5719 20.1508 19.5719 22.4159V31.0059H14.1802V13.6416H19.3562V16.0147H19.4287C19.9467 15.129 20.6953 14.4004 21.5946 13.9064C22.494 13.4125 23.5105 13.1717 24.5358 13.2097C30.0007 13.2097 31.0083 16.8043 31.0083 21.4807L31.006 31.0065ZM8.09621 11.2682C6.36811 11.2685 4.96695 9.86775 4.96667 8.13965C4.96638 6.41155 6.36697 5.0104 8.09507 5.01011C9.82317 5.00969 11.2243 6.41042 11.2246 8.13851C11.2248 8.96838 10.8953 9.76432 10.3086 10.3512C9.72188 10.9382 8.92608 11.268 8.09621 11.2682ZM10.7922 31.0066H5.39468V13.6416H10.7921V31.0065L10.7922 31.0066ZM33.694 0.00264849H2.68533C1.21978 -0.0138407 0.0179107 1.16016 0 2.62571V33.7638C0.0173421 35.23 1.21907 36.4052 2.68518 36.3898H33.694C35.1633 36.408 36.3697 35.2329 36.39 33.7638V2.6233C36.3691 1.1549 35.1626 -0.0189581 33.694 0.000231971" fill="#0A66C2"/></g>
-                            <defs><clipPath id="clip3"><rect width="36.39" height="36.39" rx="5" fill="white"/></clipPath></defs>
-                        </svg>
-                    </div>
-                    <div class="team-card__meta">
-                        <h3 class="team-card__name">David Hasan</h3>
-                        <p class="team-card__role">Advisor</p>
-                    </div>
-                    <p class="team-card__bio">CEO of Gaza Children Village</p>
-                </div>
             </div>
             <!-- Carousel dots (mobile only) -->
             <div id="team-dots" class="dots">
                 <span class="team-dot team-dot-active"></span>
-                <span class="team-dot"></span>
                 <span class="team-dot"></span>
                 <span class="team-dot"></span>
             </div>
@@ -1625,7 +1546,7 @@
                         <!-- Author Details -->
                         <div class="quote__meta">
                             <p class="quote__name">Nareman Dayya</p>
-                            <p class="quote__role">Palestine Operations Advisor, Karama Data</p>
+                            <p class="quote__role">Operations Advisor, Karama Data</p>
                         </div>
                     </div>
                 </div>
@@ -1770,26 +1691,18 @@
                 <!-- Divider 3 -->
                 <div class="footer__divider"></div>
 
-                <!-- Partners & Affiliations -->
+                <!-- Services -->
                 <div class="footer__col">
-                    <h4 class="footer__heading" style="margin-bottom: 0;">Partners & Affiliations</h4>
-                    <div class="footer__partners">
-                        <div class="footer__partner">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 36 36" fill="none">
-                                <circle cx="18" cy="18" r="16" fill="#488EFF" opacity="0.2"/>
-                                <path d="M18 8C12.48 8 8 12.48 8 18s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm2.5-9c.83 0 1.5-.67 1.5-1.5S21.33 14 20.5 14s-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm-5 0c.83 0 1.5-.67 1.5-1.5S13.33 14 12.5 14s-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm2.5 6.5c2.33 0 4.31-1.46 5.11-3.5h-10.22c.8 2.04 2.78 3.5 5.11 3.5z" fill="#488EFF"/>
-                            </svg>
-                            <div>
-                                <p class="footer__partner-label">Supported by</p>
-                                <p class="footer__partner-name">Gaza Children Village<br/>(GCV)</p>
-                            </div>
-                        </div>
-                        <div class="footer__llc">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none">
-                                <path d="M12 1C5.9 1 1 5.9 1 12s4.9 11 11 11 11-4.9 11-11S18.1 1 12 1zm0 20c-4.97 0-9-4.03-9-9s4.03-9 9-9 9 4.03 9 9-4.03 9-9 9zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 9 15.5 9 14 9.67 14 10.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 9 8.5 9 7 9.67 7 10.5 7.67 12 8.5 12zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z" fill="#488EFF"/>
-                            </svg>
-                            <span>US-Incorporated LLC</span>
-                        </div>
+                    <div>
+                        <h4 class="footer__heading">Our Services</h4>
+                        <ul class="footer__list">
+                            <li><a href="#services">NLP Annotation</a></li>
+                            <li><a href="#services">ASR Data Annotation</a></li>
+                            <li><a href="#services">RLHF & Preference Ranking</a></li>
+                            <li><a href="#services">Conversational AI</a></li>
+                            <li><a href="#services">Quality Assurance</a></li>
+                            <li><a href="#services">Enterprise Compliance</a></li>
+                        </ul>
                     </div>
                 </div>
             </div>
