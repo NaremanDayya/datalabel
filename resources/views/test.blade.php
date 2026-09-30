@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Karama Data - Arabic AI Annotation</title>
-    <link rel="icon" href="{{ asset('public/favicon.ico') }}" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('public/favicon-32x32.png') }}">
-    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('public/favicon-192x192.png') }}">
-    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('public/apple-touch-icon.png') }}">
+    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('favicon-192x192.png') }}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ asset('apple-touch-icon.png') }}">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -178,7 +178,7 @@
             flex-direction: column;
             color: #FFFFFF;
             background-color: var(--navy-900);
-            background-image: url('{{ asset('public/images/Rectangle-122.png') }}');
+            background-image: url('{{ asset('images/Rectangle-122.png') }}');
             background-size: cover;
             background-position: center top;
             background-repeat: no-repeat;
@@ -241,7 +241,7 @@
         @media (min-width: 768px) {
             .hero {
                 margin-bottom: var(--trust-overlap);
-                background-image: linear-gradient(rgba(1, 33, 61, 0.55), rgba(1, 33, 61, 0.55)), url('{{ asset('public/images/hero-digital-head.png') }}');
+                background-image: linear-gradient(rgba(1, 33, 61, 0.55), rgba(1, 33, 61, 0.55)), url('{{ asset('images/hero-digital-head.png') }}');
                 background-position: center;
             }
             .hero__inner {
@@ -566,7 +566,7 @@
             aspect-ratio: 584 / 168;
             border-radius: 15px;
             border: 1px solid #E6E6E6;
-            background: #FFFFFF url('{{ asset('public/images/image-6.png') }}') center / contain no-repeat;
+            background: #FFFFFF url('{{ asset('images/image-6.png') }}') center / contain no-repeat;
         }
         @media (min-width: 480px) {
             .diagram__arrow { flex-basis: auto; transform: none; }
@@ -776,7 +776,7 @@
         .footer__grid { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-bottom: 2.5rem; }
         .footer__col { display: flex; flex-direction: column; gap: 1.25rem; min-width: 0; }
         .footer__divider { display: none; }
-        .footer__logo { width: 12.5rem; max-width: 100%; aspect-ratio: 4 / 1; background: url('{{ asset('public/images/Rectangle-119.png') }}') center / contain no-repeat; }
+        .footer__logo { width: 12.5rem; max-width: 100%; aspect-ratio: 4 / 1; background: url('{{ asset('images/Rectangle-119.png') }}') center / contain no-repeat; }
         .footer__tagline { color: #A8C9FF; font-size: 1rem; font-weight: 500; line-height: 1.25; letter-spacing: 0.0375em; }
         .footer__text { color: #C4C4C4; font-size: 0.875rem; font-weight: 500; line-height: 1.67; letter-spacing: 0.04em; }
         .footer__pill { align-self: flex-start; padding: 0.5rem 0.75rem; border-radius: 5px; border: 1px solid #C4C4C4; background: rgba(37, 99, 235, 0.2); }
@@ -813,7 +813,7 @@
     <!-- Navigation -->
     <nav class="nav">
         <div id="nav-inner" class="nav__inner container">
-            <img src="{{ asset('public/images/logo.png') }}" alt="Karama Data" class="nav__logo">
+            <img src="{{ asset('images/logo.png') }}" alt="Karama Data" class="nav__logo">
             <div id="nav-desktop-links" class="nav__links">
                 <a href="#why-arabic" class="nav__link">Why Arabic</a>
                 <a href="#results" class="nav__link">Results</a>
@@ -914,7 +914,7 @@
     <section id="why-arabic" class="section section--soft">
         <div class="why__grid container">
             <div class="why__media">
-                <img src="{{ asset('public/images/human-ai-interaction.png') }}" alt="Why Arabic" class="why__img">
+                <img src="{{ asset('images/human-ai-interaction.png') }}" alt="Why Arabic" class="why__img">
             </div>
             <div>
                 <div class="why__title">
@@ -960,7 +960,7 @@
                     </div>
                 </div>
                 <div class="split-card__media split-card__media--first">
-                    <img src="{{ asset('public/images/Rectangle-89.png') }}" alt="Arabic Training Data" class="split-card__img">
+                    <img src="{{ asset('images/Rectangle-89.png') }}" alt="Arabic Training Data" class="split-card__img">
                 </div>
             </div>
         </div>
@@ -1397,7 +1397,7 @@
             <!-- Image & Paragraph Container -->
             <div class="split-card split-card--tint workforce__intro">
                 <div class="split-card__media">
-                    <img src="{{ asset('public/images/arabic-annotators-team.png') }}" alt="Arabic Annotators Team" class="split-card__img">
+                    <img src="{{ asset('images/arabic-annotators-team.png') }}" alt="Arabic Annotators Team" class="split-card__img">
                 </div>
                 <div style="display: flex; align-items: center;">
                     <p class="workforce__text">Our annotator workforce is our primary quality asset. We invest in their training, their ownership stake, and their stability — because high-quality annotations require a workforce that is both skilled and retained.</p>
