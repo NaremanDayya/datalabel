@@ -902,7 +902,7 @@
                     </svg>
                     <div>
                         <div class="trust-title">RLHF Agreement</div>
-                        <div class="trust-subtitle">Kappa .62</div>
+                        <div class="trust-subtitle">Kappa .81</div>
                     </div>
                 </div>
 
@@ -975,7 +975,7 @@
                         <span style="color: #043763;">Quality We Can </span>
                         <span class="accent">Prove</span>
                     </div>
-                    <p class="lead results__lead">In our first structured pilot, our annotation team completed 3,031 annotation tasks across three task types — every result benchmarked against published international standards.</p>
+                    <p class="lead results__lead">In our latest pilot, 17 labelers completed 34,967 scored annotations across three projects in nine days, with 91.1% average accuracy. Every result was benchmarked against published international standards.</p>
                 </div>
             </div>
 
@@ -988,9 +988,9 @@
                             <circle cx="20.5" cy="20.5" r="18" stroke="#488EFF" stroke-width="2.5" fill="none"/>
                             <path d="M13 20.5l5.5 5.5 9.5-10" stroke="#488EFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
                         </svg>
-                        <div class="metric__value text-blue">3,031</div>
-                        <div class="metric__label">Tasks completed</div>
-                        <div class="metric__note text-blue">100% completion rate</div>
+                        <div class="metric__value text-blue">34,967</div>
+                        <div class="metric__label">Scored annotations</div>
+                        <div class="metric__note text-blue">17 labelers · 3 projects</div>
                     </div>
                     <div class="metric__bar bg-blue"></div>
                 </div>
@@ -1001,9 +1001,9 @@
                         <svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41" fill="none" class="metric__icon">
                             <path d="M25.4277 10.1709V12.7136H33.801L22.8849 23.6297L17.4269 18.1717C17.1885 17.9333 16.8652 17.7994 16.5281 17.7994C16.191 17.7994 15.8676 17.9333 15.6292 18.1717L2.54297 31.2579L4.34069 33.0556L16.5281 20.8682L21.9861 26.3262C22.2245 26.5646 22.5478 26.6985 22.8849 26.6985C23.2221 26.6985 23.5454 26.5646 23.7838 26.3262L35.5987 14.5114V22.8846H38.1414V10.1709H25.4277Z" fill="#0CD247"/>
                         </svg>
-                        <div class="metric__value text-green">91.4%</div>
-                        <div class="metric__label">Top accuracy</div>
-                        <div class="metric__note" style="color: #00A651;">preference Ranking</div>
+                        <div class="metric__value text-green">91.1%</div>
+                        <div class="metric__label">Average accuracy</div>
+                        <div class="metric__note" style="color: #00A651;">Across 3 projects</div>
                     </div>
                     <div class="metric__bar bg-green"></div>
                 </div>
@@ -1015,9 +1015,9 @@
                             <path d="M22.4043 18.6587L24.5973 31.0004C24.6218 31.1457 24.6014 31.295 24.5388 31.4285C24.4762 31.5619 24.3744 31.673 24.2469 31.747C24.1194 31.821 23.9724 31.8542 23.8255 31.8424C23.6785 31.8305 23.5388 31.7741 23.4248 31.6807L18.2426 27.7912C17.9924 27.6043 17.6885 27.5033 17.3763 27.5033C17.064 27.5033 16.7601 27.6043 16.5099 27.7912L11.3191 31.6792C11.2052 31.7725 11.0655 31.8288 10.9188 31.8407C10.7721 31.8526 10.6252 31.8194 10.4978 31.7456C10.3704 31.6719 10.2686 31.561 10.2058 31.4279C10.143 31.2947 10.1224 31.1456 10.1466 31.0004L12.3381 18.6587" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                             <path d="M17.3707 20.2654C22.1674 20.2654 26.0559 16.3769 26.0559 11.5802C26.0559 6.78351 22.1674 2.89502 17.3707 2.89502C12.574 2.89502 8.68555 6.78351 8.68555 11.5802C8.68555 16.3769 12.574 20.2654 17.3707 20.2654Z" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
-                        <div class="metric__value text-purple">0.623</div>
-                        <div class="metric__label">RLHF Kappa score</div>
-                        <div class="metric__note text-purple">1 vs 0.27 - 0.39</div>
+                        <div class="metric__value text-purple">0.81–0.91</div>
+                        <div class="metric__label">Shared-task kappa</div>
+                        <div class="metric__note text-purple">140 shared tasks</div>
                     </div>
                     <div class="metric__bar bg-purple"></div>
                 </div>
@@ -1028,9 +1028,9 @@
                         <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none" class="metric__icon">
                             <path d="M21 3L5 21h13l-1 14 16-18H20L21 3z" fill="#F59E0B"/>
                         </svg>
-                        <div class="metric__value text-amber">470/hr</div>
-                        <div class="metric__label">Team throughput</div>
-                        <div class="metric__note text-amber">2-labeler pilot team</div>
+                        <div class="metric__value text-amber">9 of 17</div>
+                        <div class="metric__label">Labelers above 95%</div>
+                        <div class="metric__note text-amber">Average across 3 projects</div>
                     </div>
                     <div class="metric__bar bg-amber"></div>
                 </div>
@@ -1047,29 +1047,29 @@
                                 <span>Above Benchmark</span>
                             </div>
                         </div>
-                        <p class="result__meta">667 items - RLHF / Model Alignment</p>
+                        <p class="result__meta">5,359 annotations - RLHF / Model Alignment</p>
                         <div class="result__block">
                             <div class="result__row">
                                 <span class="result__key">Avg accuracy</span>
-                                <span class="result__val text-green">88.6%</span>
+                                <span class="result__val text-green">88.0%</span>
                             </div>
                             <div class="bar">
-                                <div class="bar__fill bg-green" style="width: 88.6%;"></div>
+                                <div class="bar__fill bg-green" style="width: 88.0%;"></div>
                             </div>
                         </div>
                         <p class="result__bench">Benchmark: 83–87% (major AI labs)</p>
                         <div class="result__kappa">
                             <p class="result__key">Cohen's Kappa</p>
                             <div class="result__row">
-                                <span class="result__val result__val--big text-green">0.623</span>
+                                <span class="result__val result__val--big text-green">0.81</span>
                             </div>
                             <div class="bar bar--thick">
-                                <div class="bar__fill bg-green" style="width: 62.3%;"></div>
+                                <div class="bar__fill bg-green" style="width: 81%;"></div>
                             </div>
                             <p class="result__bench">Benchmark: 0.57–0.83 (OpenAI/NVIDIA)</p>
                         </div>
                         <div class="note note--green">
-                            <p class="best-labeler-note">Best labeler: 91.4% - No Arabic RLHF benchmark exists — first-of-kind data</p>
+                            <p class="best-labeler-note">Best labeler: 98.1% · Weak point: Tie answered as A or B</p>
                         </div>
                     </div>
                 </div>
@@ -1080,32 +1080,32 @@
                         <div class="result__head">
                             <h3 class="result__title">Dialect Identification</h3>
                             <div class="badge badge--purple">
-                                <span>On Par</span>
+                                <span>Above Benchmark</span>
                             </div>
                         </div>
-                        <p class="result__meta">960 items - MSA, Levantine, Gulf, Egyptian, Iraqi, Maghrebi</p>
+                        <p class="result__meta">8,222 annotations - MSA, Levantine, Gulf, Egyptian, Iraqi, Maghrebi</p>
                         <div class="result__block">
                             <div class="result__row">
                                 <span class="result__key">Avg accuracy</span>
-                                <span class="result__val text-purple">71.2%</span>
+                                <span class="result__val text-purple">91.8%</span>
                             </div>
                             <div class="bar">
-                                <div class="bar__fill bg-purple" style="width: 71.2%;"></div>
+                                <div class="bar__fill bg-purple" style="width: 91.8%;"></div>
                             </div>
                         </div>
                         <p class="result__bench">Benchmark: 65–80% (NADI 2024)</p>
                         <div class="result__kappa">
                             <p class="result__key">Cohen's Kappa</p>
                             <div class="result__row">
-                                <span class="result__val result__val--big text-purple">0.572</span>
+                                <span class="result__val result__val--big text-purple">0.91</span>
                             </div>
                             <div class="bar bar--thick">
-                                <div class="bar__fill bg-purple" style="width: 57.2%;"></div>
+                                <div class="bar__fill bg-purple" style="width: 91%;"></div>
                             </div>
                             <p class="result__bench">Benchmark: 0.59 (NADI 2024, Palestinian Arabic)</p>
                         </div>
                         <div class="note note--purple">
-                            <p class="best-labeler-note">Best labeler: 77% - Compared against the largest Arabic dialect competition globally</p>
+                            <p class="best-labeler-note">Best labeler: 96.3% · Weak point: Egyptian vs. Levantine, Iraqi vs. Gulf</p>
                         </div>
                     </div>
                 </div>
@@ -1116,32 +1116,32 @@
                         <div class="result__head">
                             <h3 class="result__title">Sentiment Tagging</h3>
                             <div class="badge badge--amber">
-                                <span>Near Target</span>
+                                <span>Above Benchmark</span>
                             </div>
                         </div>
-                        <p class="result__meta">667 items - RLHF / Model Alignment</p>
+                        <p class="result__meta">21,386 annotations - Sentiment tagging</p>
                         <div class="result__block">
                             <div class="result__row">
                                 <span class="result__key">Avg accuracy</span>
-                                <span class="result__val text-amber">62.5%</span>
+                                <span class="result__val text-amber">93.4%</span>
                             </div>
                             <div class="bar">
-                                <div class="bar__fill bg-amber" style="width: 62.5%;"></div>
+                                <div class="bar__fill bg-amber" style="width: 93.4%;"></div>
                             </div>
                         </div>
                         <p class="result__bench">Benchmark: 60–75% (AraSenTi-Tweet)</p>
                         <div class="result__kappa">
                             <p class="result__key">Cohen's Kappa</p>
                             <div class="result__row">
-                                <span class="result__val result__val--big text-amber">0.532</span>
+                                <span class="result__val result__val--big text-amber">0.83</span>
                             </div>
                             <div class="bar bar--thick">
-                                <div class="bar__fill bg-amber" style="width: 53.2%;"></div>
+                                <div class="bar__fill bg-amber" style="width: 83%;"></div>
                             </div>
                             <p class="result__bench">Target: 0.66–0.70 (Arabic NLP)</p>
                         </div>
                         <div class="note note--amber">
-                            <p class="best-labeler-note">Best labeler: 73.2% - Guideline improvement identified & incorporated into SOP</p>
+                            <p class="best-labeler-note">Best labeler: 99.1% · Weak point: Neutral facts labeled Positive</p>
                         </div>
                     </div>
                 </div>
@@ -1154,7 +1154,7 @@
         <div class="cta__stack container">
             <!-- Banner -->
             <div class="banner">
-                <p class="banner__text">Benchmarked against published research: NADI 2024 (ACI/WANLP) · AraSenti-Tweet · ASAD Corpus · MultiPref 2024 · HelperBot 2024. On Preference Ranking — the highest-value task for AI companies — our Kappa of 0.623 significantly outperforms figures published by OpenAI and NVIDIA.</p>
+                <p class="banner__text">Benchmarked against published research: NADI 2024 (ACI/WANLP) · AraSenti-Tweet · ASAD Corpus · MultiPref 2024 · HelperBot 2024. On Preference Ranking — the highest-value task for AI companies — our accuracy of 88.0% is above the 83–87% range published by major AI labs, with a Kappa of 0.81.</p>
                 <button class="btn btn--blue">
                     Request a Pilot
                 </button>
@@ -1443,7 +1443,7 @@
                         <p class="wf-card__num">02</p>
                         <div class="wf-card__group">
                             <p class="wf-card__title">Trained</p>
-                            <p class="wf-card__sub">3,031 annotations delivered</p>
+                            <p class="wf-card__sub">34,967 annotations delivered</p>
                         </div>
                         <p class="wf-card__text">Structured onboarding in annotation methodologies, quality standards, and task-specific guidelines before any production work</p>
                     </div>
